@@ -12,8 +12,8 @@
 <img src="https://img.shields.io/badge/Status-Open%20to%202027%20Roles-5319E7?style=flat-square" alt="Status: Open to 2027 Roles" />
 </p>
 <p>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:katkaromkar232@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/omkar-katkar-54a8532a0/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/omkarkat09?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
 </p>
 </td>
