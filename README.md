@@ -97,7 +97,6 @@
 <td width="76%" valign="middle">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
 </td>
 </tr>
 <tr>
